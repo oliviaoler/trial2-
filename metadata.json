@@ -1,0 +1,7 @@
+{
+  "name": "MediSnap - PulsePoint AI",
+  "description": "A specialized real-time medical financial controller for small practices, providing variance analysis, labor efficiency metrics, and AI-driven expense categorization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
